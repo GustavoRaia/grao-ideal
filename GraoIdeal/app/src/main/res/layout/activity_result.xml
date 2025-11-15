@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="24dp">
+
+        <TextView
+            android:id="@+id/tvResultTitle"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="@string/result_title"
+            android:textSize="20sp"
+            android:textColor="@color/text_secondary"
+            android:gravity="center"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:layout_marginTop="40dp"/>
+
+        <ImageView
+            android:id="@+id/imgCoffeeResult"
+            android:layout_width="150dp"
+            android:layout_height="150dp"
+            android:src="@drawable/coffee_cup"
+            android:contentDescription="Coffee Result Image"
+            app:layout_constraintTop_toBottomOf="@id/tvResultTitle"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:layout_marginTop="24dp"/>
+
+        <TextView
+            android:id="@+id/tvCoffeeName"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="Cappuccino"
+            android:textSize="32sp"
+            android:textStyle="bold"
+            android:textColor="@color/coffee_dark"
+            android:gravity="center"
+            app:layout_constraintTop_toBottomOf="@id/imgCoffeeResult"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:layout_marginTop="16dp"/>
+
+        <TextView
+            android:id="@+id/tvCoffeeDescription"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="@string/coffee_cappuccino_desc"
+            android:textSize="16sp"
+            android:textColor="@color/text_secondary"
+            android:gravity="center"
+            app:layout_constraintTop_toBottomOf="@id/tvCoffeeName"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:layout_marginTop="16dp"/>
+
+        <Button
+            android:id="@+id/btnShare"
+            android:layout_width="0dp"
+            android:layout_height="60dp"
+            android:text="@string/btn_share"
+            android:textSize="16sp"
+            android:backgroundTint="@color/coffee_brown"
+            app:layout_constraintTop_toBottomOf="@id/tvCoffeeDescription"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:layout_marginTop="32dp"/>
+
+        <Button
+            android:id="@+id/btnLearnMore"
+            android:layout_width="0dp"
+            android:layout_height="60dp"
+            android:text="@string/btn_learn_more"
+            android:textSize="16sp"
+            android:backgroundTint="@color/coffee_light"
+            app:layout_constraintTop_toBottomOf="@id/btnShare"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:layout_marginTop="12dp"/>
+
+        <Button
+            android:id="@+id/btnRestart"
+            android:layout_width="0dp"
+            android:layout_height="60dp"
+            android:text="@string/btn_restart"
+            android:textSize="16sp"
+            android:backgroundTint="@color/coffee_dark"
+            app:layout_constraintTop_toBottomOf="@id/btnLearnMore"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:layout_marginTop="24dp"
+            android:layout_marginBottom="24dp"/>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</ScrollView>

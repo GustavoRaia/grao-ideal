@@ -1,0 +1,73 @@
+<resources>
+    <string name="app_name">Grão Ideal</string>
+    
+    <!-- Welcome Screen -->
+    <string name="welcome_title">Encontre Seu Café Ideal</string>
+    <string name="welcome_subtitle">Descubra qual bebida de café combina perfeitamente com você!</string>
+    <string name="btn_start">Começar Quiz</string>
+    
+    <!-- Question 1 -->
+    <string name="q1_title">Qual a intensidade que você prefere?</string>
+    <string name="q1_option_light">Suave e leve</string>
+    <string name="q1_option_medium">Equilibrado</string>
+    <string name="q1_option_strong">Forte e intenso</string>
+    
+    <!-- Question 2 -->
+    <string name="q2_title">E quanto ao leite?</string>
+    <string name="q2_option_no_milk">Prefiro sem leite</string>
+    <string name="q2_option_little_milk">Um pouco de leite</string>
+    <string name="q2_option_lots_milk">Bastante leite</string>
+    <string name="q2_option_foam">Com espuma cremosa</string>
+    
+    <!-- Question 3 -->
+    <string name="q3_title">Qual o nível de doçura ideal?</string>
+    <string name="q3_sweet">Gosto de bebidas doces</string>
+    <string name="q3_balanced">Meio termo</string>
+    <string name="q3_bitter">Prefiro amargo</string>
+    
+    <!-- Question 4 -->
+    <string name="q4_title">Quando você costuma tomar café?</string>
+    <string name="q4_morning">De manhã cedo</string>
+    <string name="q4_afternoon">À tarde</string>
+    <string name="q4_evening">À noite</string>
+    <string name="q4_anytime">A qualquer hora</string>
+    
+    <!-- Buttons -->
+    <string name="btn_next">Próximo</string>
+    <string name="btn_finish">Ver Resultado</string>
+    <string name="btn_share">Compartilhar</string>
+    <string name="btn_learn_more">Saiba Mais</string>
+    <string name="btn_contact">Entre em Contato</string>
+    <string name="btn_restart">Fazer Novamente</string>
+    
+    <!-- Result Screen -->
+    <string name="result_title">Seu Café Ideal é:</string>
+    <string name="result_description">Descrição</string>
+    <string name="share_subject">Meu Café Ideal</string>
+    <string name="share_text">Descobri meu café ideal no app Grão Ideal: %s! Experimente você também!</string>
+    
+    <!-- Coffee Types -->
+    <string name="coffee_espresso">Espresso</string>
+    <string name="coffee_espresso_desc">Puro, intenso e cheio de sabor. Para quem aprecia o verdadeiro gosto do café.</string>
+    
+    <string name="coffee_americano">Americano</string>
+    <string name="coffee_americano_desc">Suave e prolongado. Perfeito para quem gosta de saborear por mais tempo.</string>
+    
+    <string name="coffee_cappuccino">Cappuccino</string>
+    <string name="coffee_cappuccino_desc">Equilibrado entre café, leite e espuma. Clássico e cremoso.</string>
+    
+    <string name="coffee_latte">Latte</string>
+    <string name="coffee_latte_desc">Suave e cremoso, com muito leite. Ideal para quem prefere bebidas mais leves.</string>
+    
+    <string name="coffee_macchiato">Macchiato</string>
+    <string name="coffee_macchiato_desc">Espresso com um toque de espuma. Intenso com leveza.</string>
+    
+    <string name="coffee_mocha">Mocha</string>
+    <string name="coffee_mocha_desc">Café com chocolate e leite. Para os amantes de sabores doces.</string>
+    
+    <string name="coffee_flat_white">Flat White</string>
+    <string name="coffee_flat_white_desc">Café forte com leite vaporizado aveludado. Intenso e cremoso.</string>
+    
+    <string name="coffee_affogato">Affogato</string>
+    <string name="coffee_affogato_desc">Espresso sobre sorvete de baunilha. Uma sobremesa deliciosa!</string>
+</resources>
